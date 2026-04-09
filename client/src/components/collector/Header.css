@@ -1,0 +1,62 @@
+/* ══ COLLECTOR TOPBAR ═══════════════════════════════════ */
+.chd-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 28px;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 1px 8px rgba(0,0,0,0.04);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  font-family: 'Poppins', sans-serif;
+}
+
+.chd-page-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: -0.3px;
+}
+
+.chd-right {
+  display: flex;
+  align-items: center;
+}
+
+.chd-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chd-uinfo { text-align: right; }
+
+.chd-uname {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1a1a1a;
+  line-height: 1.2;
+}
+
+.chd-urole {
+  font-size: 10px;
+  color: #9ca3af;
+}
+
+.chd-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1F6F4A, #3FAE6A);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}

@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ── Hero ── */
+.crd-hero {
+  background: linear-gradient(135deg, #0f3d22 0%, #1f7a45 55%, #38a169 100%);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(31,111,74,0.18);
+  overflow: hidden;
+  padding: 28px 28px 24px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.crd-hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.crd-hero-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.crd-hero-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.crd-hero-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.crd-hero-sub {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.75);
+  margin: 4px 0 0;
+}
+
+.crd-count-chip {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 6px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  flex-shrink: 0;
+}
+
+/* ── Content ── */
+.crd-content {
+  padding: 24px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.crd-error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #b91c1c;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.crd-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 48px 16px;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* ── Grid ── */
+.crd-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 1024px) {
+  .crd-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ── Card ── */
+.crd-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 22px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.crd-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.crd-card-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.crd-badge-completed {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #d1fae5;
+  color: #065f46;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── Card Body ── */
+.crd-card-body {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 480px) {
+  .crd-card-body {
+    grid-template-columns: 3fr 1fr;
+  }
+}
+
+.crd-details {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.crd-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  color: #374151;
+  flex-wrap: wrap;
+}
+
+.crd-icon {
+  color: #1F6F4A;
+  flex-shrink: 0;
+}
+
+.crd-label {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.crd-capitalize {
+  text-transform: capitalize;
+}
+
+/* ── Resident Review ── */
+.crd-review {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+}
+
+.crd-review-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+  margin-bottom: 2px;
+}
+
+.crd-review-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.crd-review-yes {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.crd-review-no {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.crd-review-stars {
+  display: flex;
+  gap: 2px;
+}
+
+.crd-review-comment {
+  font-size: 12px;
+  color: #374151;
+  font-style: italic;
+  margin: 0;
+}
+
+/* ── Proof Image ── */
+.crd-proof {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.crd-proof-img {
+  width: 100%;
+  max-width: 140px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+.crd-no-proof {
+  width: 100%;
+  max-width: 140px;
+  aspect-ratio: 4 / 3;
+  border: 2px dashed rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #9ca3af;
+  font-size: 11px;
+}

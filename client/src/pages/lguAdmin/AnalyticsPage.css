@@ -1,0 +1,282 @@
+/* ══ ANALYTICS PAGE ═════════════════════════════════════ */
+.anp-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: 'Poppins', sans-serif;
+  padding: 0 0 40px;
+}
+
+/* ── Hero ────────────────────────────────────────────── */
+.anp-hero {
+  position: relative;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #0f3d22 0%, #1f7a45 55%, #38a169 100%);
+  box-shadow: 0 10px 30px rgba(31,111,74,0.18);
+  overflow: hidden;
+  padding: 28px 32px;
+}
+.anp-hero::before {
+  content: '';
+  position: absolute;
+  right: -60px; top: -40px;
+  width: 260px; height: 260px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+  pointer-events: none;
+}
+.anp-hero::after {
+  content: '';
+  position: absolute;
+  left: -40px; bottom: -60px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.04);
+  pointer-events: none;
+}
+.anp-hero-inner {
+  position: relative; z-index: 1;
+  display: flex; align-items: center; gap: 14px;
+}
+.anp-hero-icon {
+  width: 46px; height: 46px; border-radius: 14px;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.2);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.anp-hero-title {
+  font-size: 22px; font-weight: 900;
+  color: #fff; letter-spacing: -0.6px;
+  line-height: 1.1; margin-bottom: 4px;
+}
+.anp-hero-sub { font-size: 12px; color: rgba(255,255,255,0.65); font-weight: 400; }
+
+/* ── Stats — operations row ─────────────────────────── */
+.anp-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+@media (max-width: 860px) { .anp-stats-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .anp-stats-grid { grid-template-columns: 1fr 1fr; gap: 10px; } }
+
+.anp-stat-card {
+  --accent:   #94a3b8;
+  --icon-bg:  rgba(148,163,184,0.12);
+  --icon-clr: #64748b;
+  position: relative;
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px 20px 18px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+.anp-stat-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--accent);
+  border-radius: 20px 20px 0 0;
+}
+.anp-stat-card.green  { --accent: #22c55e; --icon-bg: rgba(34,197,94,0.1);    --icon-clr: #16a34a; }
+.anp-stat-card.blue   { --accent: #3b82f6; --icon-bg: rgba(59,130,246,0.1);   --icon-clr: #2563eb; }
+.anp-stat-card.amber  { --accent: #f59e0b; --icon-bg: rgba(245,158,11,0.1);   --icon-clr: #d97706; }
+.anp-stat-card.purple { --accent: #8b5cf6; --icon-bg: rgba(139,92,246,0.1);   --icon-clr: #7c3aed; }
+
+.anp-stat-top {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 14px;
+}
+.anp-stat-icon {
+  width: 38px; height: 38px; border-radius: 11px;
+  background: var(--icon-bg); color: var(--icon-clr);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.anp-stat-value {
+  font-size: 32px; font-weight: 800;
+  color: #1a1a1a; letter-spacing: -1.5px; line-height: 1;
+}
+.anp-stat-label { font-size: 11px; font-weight: 600; color: #9ca3af; margin-top: 4px; }
+
+/* ── Payment row ─────────────────────────────────────── */
+.anp-payment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+@media (max-width: 680px) { .anp-payment-grid { grid-template-columns: 1fr; } }
+
+.anp-payment-card {
+  border-radius: 20px;
+  padding: 20px 22px;
+  border: 1px solid transparent;
+}
+.anp-payment-card.revenue  {
+  background: rgba(34,197,94,0.07);
+  border-color: rgba(34,197,94,0.2);
+}
+.anp-payment-card.paid     {
+  background: rgba(59,130,246,0.07);
+  border-color: rgba(59,130,246,0.18);
+}
+.anp-payment-card.priority {
+  background: rgba(139,92,246,0.07);
+  border-color: rgba(139,92,246,0.18);
+}
+
+.anp-payment-label { font-size: 11px; font-weight: 600; margin-bottom: 8px; }
+.anp-payment-card.revenue  .anp-payment-label { color: #16a34a; }
+.anp-payment-card.paid     .anp-payment-label { color: #2563eb; }
+.anp-payment-card.priority .anp-payment-label { color: #7c3aed; }
+
+.anp-payment-value { font-size: 30px; font-weight: 800; letter-spacing: -1.2px; line-height: 1; }
+.anp-payment-card.revenue  .anp-payment-value { color: #15803d; }
+.anp-payment-card.paid     .anp-payment-value { color: #1d4ed8; }
+.anp-payment-card.priority .anp-payment-value { color: #6d28d9; }
+
+/* ── Chart cards ─────────────────────────────────────── */
+.anp-card {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255,255,255,0.92);
+  border-radius: 20px;
+  padding: 22px 24px 24px;
+  box-shadow: 0 4px 22px rgba(0,0,0,0.05);
+}
+
+.anp-card-header {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 20px;
+}
+.anp-card-icon {
+  width: 32px; height: 32px; border-radius: 9px;
+  background: linear-gradient(135deg, #1F6F4A, #3FAE6A);
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 3px 10px rgba(31,111,74,0.25);
+  flex-shrink: 0;
+}
+.anp-card-title { font-size: 14px; font-weight: 800; color: #1a1a1a; letter-spacing: -0.3px; }
+.anp-card-sub   { font-size: 11px; color: #9ca3af; margin-top: 1px; }
+
+/* 2-column chart grid */
+.anp-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 680px) { .anp-2col { grid-template-columns: 1fr; } }
+
+/* ── Top Collectors table ────────────────────────────── */
+.anp-collectors-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.anp-collectors-table thead tr {
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.anp-collectors-table thead th {
+  padding: 8px 12px 10px;
+  font-size: 9px; font-weight: 700;
+  color: #9ca3af; text-transform: uppercase;
+  letter-spacing: 0.6px; text-align: left;
+}
+.anp-collectors-table thead th:last-child { text-align: right; }
+.anp-collectors-table tbody tr {
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+  transition: background 0.12s;
+}
+.anp-collectors-table tbody tr:last-child { border-bottom: none; }
+.anp-collectors-table tbody tr:hover { background: rgba(31,111,74,0.03); }
+.anp-collectors-table td {
+  padding: 11px 12px;
+  color: #374151; font-weight: 500;
+  vertical-align: middle;
+}
+.anp-collectors-table td:last-child { text-align: right; }
+.anp-collectors-rank {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: rgba(31,111,74,0.1); color: #1F6F4A;
+  font-size: 10px; font-weight: 800;
+  margin-right: 8px;
+}
+.anp-collectors-count {
+  display: inline-flex; align-items: center;
+  background: rgba(34,197,94,0.1); color: #16a34a;
+  border-radius: 100px; padding: 3px 10px;
+  font-size: 11px; font-weight: 700;
+}
+
+/* ── AI Insights ─────────────────────────────────────── */
+.anp-insights-header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.anp-insights-title-wrap { display: flex; align-items: center; gap: 10px; }
+.anp-insights-icon {
+  width: 32px; height: 32px; border-radius: 9px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 3px 10px rgba(59,130,246,0.3);
+  flex-shrink: 0;
+}
+.anp-insights-refresh {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px; font-weight: 700; color: #fff;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  border: none; border-radius: 10px; padding: 9px 18px;
+  cursor: pointer; transition: all 0.15s;
+  box-shadow: 0 3px 10px rgba(59,130,246,0.3);
+  display: flex; align-items: center; gap: 6px;
+}
+.anp-insights-refresh:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(59,130,246,0.38); }
+.anp-insights-refresh:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+.anp-insights-empty {
+  font-size: 13px; color: #9ca3af;
+  background: #f9fafb; border-radius: 12px; padding: 18px 20px;
+  text-align: center;
+}
+
+.anp-insight-block { display: flex; flex-direction: column; gap: 14px; }
+
+.anp-insight-section { border-radius: 14px; padding: 16px 18px; }
+.anp-insight-section.summary  { background: #f9fafb; border: 1px solid rgba(0,0,0,0.05); }
+.anp-insight-section.insights { background: rgba(34,197,94,0.05); border: 1px solid rgba(34,197,94,0.15); }
+.anp-insight-section.risks    { background: rgba(220,38,38,0.05); border: 1px solid rgba(220,38,38,0.12); }
+.anp-insight-section.actions  { background: rgba(59,130,246,0.05); border: 1px solid rgba(59,130,246,0.15); }
+
+.anp-insight-section-label {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.5px; margin-bottom: 8px;
+}
+.anp-insight-section.summary  .anp-insight-section-label { color: #6b7280; }
+.anp-insight-section.insights .anp-insight-section-label { color: #16a34a; }
+.anp-insight-section.risks    .anp-insight-section-label { color: #dc2626; }
+.anp-insight-section.actions  .anp-insight-section-label { color: #2563eb; }
+
+.anp-insight-text { font-size: 13px; color: #374151; line-height: 1.6; }
+.anp-insight-list {
+  list-style: none; padding: 0; margin: 0;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.anp-insight-list li {
+  font-size: 12px; color: #374151;
+  padding-left: 16px; position: relative; line-height: 1.5;
+}
+.anp-insight-list li::before {
+  content: '–';
+  position: absolute; left: 0;
+  color: currentColor; opacity: 0.5;
+}
+
+@media (max-width: 480px) {
+  .anp-hero { padding: 22px 20px; }
+  .anp-hero-title { font-size: 18px; }
+}

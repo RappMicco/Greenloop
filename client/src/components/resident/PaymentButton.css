@@ -1,0 +1,138 @@
+.pb-card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 16px;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow:
+    0 4px 22px rgba(0, 0, 0, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 20px;
+}
+
+.pb-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.pb-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 6px;
+}
+
+.pb-subtitle {
+  font-size: 10px;
+  color: #9ca3af;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.pb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pb-badge-paid {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.pb-badge-unpaid {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.pb-details {
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+
+.pb-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.pb-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.pb-label {
+  font-size: 10px;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.pb-value {
+  font-size: 11px;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: right;
+}
+
+.pb-value-paid {
+  color: #15803d;
+}
+
+.pb-action {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #1f6f4a;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(31, 111, 74, 0.18);
+  transition: all 0.15s ease;
+}
+
+.pb-action:hover {
+  transform: translateY(-1px);
+  background: #195c3d;
+  box-shadow: 0 7px 20px rgba(31, 111, 74, 0.24);
+}
+
+.pb-action:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+  transform: none;
+  box-shadow: none;
+}
+
+@media (max-width: 768px) {
+  .pb-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pb-action {
+    width: 100%;
+  }
+}

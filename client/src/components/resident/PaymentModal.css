@@ -1,0 +1,167 @@
+.pm-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(10, 15, 10, 0.45);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.pm-modal {
+  width: 100%;
+  max-width: 460px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  font-family: "Poppins", sans-serif;
+}
+
+.pm-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pm-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.pm-subtitle {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: #9ca3af;
+  line-height: 1.5;
+}
+
+.pm-close {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.04);
+  color: #6b7280;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pm-close:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: #1a1a1a;
+}
+
+.pm-body {
+  margin-top: 18px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  border-radius: 16px;
+  padding: 14px 16px;
+}
+
+.pm-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.pm-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.pm-label {
+  font-size: 11px;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.pm-value {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: right;
+}
+
+.pm-note {
+  line-height: 1.5;
+}
+
+.pm-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.pm-btn {
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 11px 16px;
+  border-radius: 11px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pm-btn-secondary {
+  background: rgba(0, 0, 0, 0.05);
+  color: #374151;
+}
+
+.pm-btn-secondary:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.pm-btn-primary {
+  background: #1f6f4a;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(31, 111, 74, 0.18);
+}
+
+.pm-btn-primary:hover {
+  background: #195c3d;
+  transform: translateY(-1px);
+}
+
+.pm-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+@media (max-width: 768px) {
+  .pm-modal {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .pm-actions {
+    flex-direction: column;
+  }
+
+  .pm-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ── Hero ── */
+.cpr-hero {
+  background: linear-gradient(135deg, #0f3d22 0%, #1f7a45 55%, #38a169 100%);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(31,111,74,0.18);
+  overflow: hidden;
+  padding: 28px 28px 24px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.cpr-hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cpr-hero-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.cpr-hero-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.cpr-hero-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.cpr-hero-sub {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.75);
+  margin: 4px 0 0;
+}
+
+/* ── Content ── */
+.cpr-content {
+  padding: 24px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.cpr-error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #b91c1c;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.cpr-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 48px 16px;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* ── Grid ── */
+.cpr-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 1024px) {
+  .cpr-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ── Card ── */
+.cpr-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 22px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cpr-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cpr-card-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.cpr-badge-enroute {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #dbeafe;
+  color: #1e40af;
+  white-space: nowrap;
+  text-transform: capitalize;
+  flex-shrink: 0;
+}
+
+/* ── Card Rows ── */
+.cpr-card-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cpr-card-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #374151;
+  flex-wrap: wrap;
+}
+
+.cpr-icon {
+  color: #1F6F4A;
+  flex-shrink: 0;
+}
+
+.cpr-row-label {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cpr-capitalize {
+  text-transform: capitalize;
+}
+
+/* ── Navigate Button ── */
+.cpr-navigate-btn {
+  width: 100%;
+  padding: 11px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(59, 130, 246, 0.4);
+  background: rgba(59, 130, 246, 0.08);
+  color: #1e40af;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.15s;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.cpr-navigate-btn:hover {
+  background: rgba(59, 130, 246, 0.15);
+}
+
+/* ── Complete Button ── */
+.cpr-complete-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #1f7a45, #38a169);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: opacity 0.15s;
+  margin-top: 4px;
+}
+
+.cpr-complete-btn:hover {
+  opacity: 0.88;
+}

@@ -1,0 +1,82 @@
+/* ══ ADMIN LAYOUT ══════════════════════════════════════ */
+.al-layout {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  min-height: 100vh;
+}
+
+.al-content {
+  flex: 1;
+  min-width: 0;
+  margin-left: 222px;
+  display: flex;
+  flex-direction: column;
+}
+
+.al-main {
+  flex: 1;
+  background: #f6f8f7;
+  padding: 24px;
+}
+
+/* ── Mobile bottom nav ──────────────────────────────── */
+.al-mobile-nav {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .al-content {
+    margin-left: 0;
+  }
+
+  .al-main {
+    padding: 16px 16px 90px; /* extra bottom padding for nav bar */
+  }
+
+  .al-mobile-nav {
+    display: block;
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: #0d1a10;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .al-mn-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 8px 0 calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .al-mn-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.35);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 10px;
+    transition: color 0.15s;
+    min-width: 48px;
+  }
+
+  .al-mn-btn:hover {
+    color: rgba(255,255,255,0.7);
+  }
+
+  .al-mn-btn.al-mn-active {
+    color: #3FAE6A;
+    font-weight: 700;
+  }
+
+  .al-mn-btn.al-mn-active svg {
+    stroke: #3FAE6A;
+  }
+}

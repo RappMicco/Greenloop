@@ -1,0 +1,58 @@
+/* ══ TRUCK STATS CARDS ══════════════════════════════════ */
+.tsc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  font-family: 'Poppins', sans-serif;
+}
+@media (max-width: 860px) { .tsc-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .tsc-grid { grid-template-columns: 1fr 1fr; gap: 10px; } }
+
+.tsc-card {
+  --accent:   #94a3b8;
+  --icon-bg:  rgba(148,163,184,0.12);
+  --icon-clr: #64748b;
+
+  position: relative;
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px 20px 18px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+.tsc-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--accent);
+  border-radius: 20px 20px 0 0;
+}
+
+/* Variants */
+.tsc-card.total       { --accent: #94a3b8; --icon-bg: rgba(148,163,184,0.12); --icon-clr: #64748b; }
+.tsc-card.available   { --accent: #22c55e; --icon-bg: rgba(34,197,94,0.1);    --icon-clr: #16a34a; }
+.tsc-card.in_use      { --accent: #3b82f6; --icon-bg: rgba(59,130,246,0.1);   --icon-clr: #2563eb; }
+.tsc-card.maintenance { --accent: #f59e0b; --icon-bg: rgba(245,158,11,0.1);   --icon-clr: #d97706; }
+
+.tsc-top {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 14px;
+}
+.tsc-icon {
+  width: 38px; height: 38px; border-radius: 11px;
+  background: var(--icon-bg);
+  color: var(--icon-clr);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.tsc-value {
+  font-size: 34px; font-weight: 800;
+  color: #1a1a1a; letter-spacing: -1.5px;
+  line-height: 1;
+}
+.tsc-label {
+  font-size: 11px; font-weight: 600;
+  color: #9ca3af; margin-top: 4px;
+}

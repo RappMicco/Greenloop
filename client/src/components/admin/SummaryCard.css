@@ -1,0 +1,90 @@
+/* ══ SUMMARY CARD ══════════════════════════════════════ */
+.sc-card {
+  --accent:   #94a3b8;
+  --icon-bg:  rgba(148,163,184,0.12);
+  --icon-clr: #64748b;
+
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px 22px 22px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  border: 1px solid rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.18s, box-shadow 0.18s;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* top accent stripe */
+.sc-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--accent);
+  border-radius: 20px 20px 0 0;
+}
+
+.sc-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.1);
+}
+
+/* Icon badge */
+.sc-icon {
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  background: var(--icon-bg);
+  color: var(--icon-clr);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  align-self: flex-end;
+  margin-bottom: 10px;
+}
+
+/* Value */
+.sc-value {
+  font-size: 36px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+  letter-spacing: -1.5px;
+  margin-bottom: 6px;
+}
+
+/* Title */
+.sc-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: #9ca3af;
+  line-height: 1.4;
+}
+
+/* ── Variants ───────────────────────────────────────── */
+.sc-default {
+  --accent:   #334155;
+  --icon-bg:  rgba(51,65,85,0.08);
+  --icon-clr: #475569;
+}
+.sc-success {
+  --accent:   #22c55e;
+  --icon-bg:  rgba(34,197,94,0.1);
+  --icon-clr: #16a34a;
+}
+.sc-warning {
+  --accent:   #f59e0b;
+  --icon-bg:  rgba(245,158,11,0.1);
+  --icon-clr: #d97706;
+}
+.sc-danger {
+  --accent:   #ef4444;
+  --icon-bg:  rgba(239,68,68,0.1);
+  --icon-clr: #dc2626;
+}
+.sc-info {
+  --accent:   #3b82f6;
+  --icon-bg:  rgba(59,130,246,0.1);
+  --icon-clr: #2563eb;
+}

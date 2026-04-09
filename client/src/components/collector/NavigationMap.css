@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ── Overlay ── */
+.nvm-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  background: #0d1a10;
+}
+
+/* ── Header ── */
+.nvm-header {
+  background: linear-gradient(135deg, #0f3d22 0%, #1f7a45 55%, #38a169 100%);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.3);
+}
+
+.nvm-close-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s;
+}
+
+.nvm-close-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.nvm-header-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.nvm-header-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nvm-header-address {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.72);
+  margin: 2px 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nvm-header-chips {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex-shrink: 0;
+  align-items: flex-end;
+}
+
+.nvm-chip {
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.nvm-chip-loading {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 3px 10px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.55);
+  white-space: nowrap;
+}
+
+/* ── Map Wrap ── */
+.nvm-map-wrap {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ── Waiting / Error states ── */
+.nvm-waiting,
+.nvm-error-state {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: #0d1a10;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+}
+
+.nvm-waiting-pulse {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(63, 174, 106, 0.25);
+  border: 3px solid #38a169;
+  animation: nvm-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes nvm-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.25); opacity: 0.6; }
+}
+
+/* ── Collector live dot ── */
+.nvm-dot-outer {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(59, 130, 246, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: nvm-gps-pulse 1.8s ease-in-out infinite;
+}
+
+.nvm-dot-inner {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #3b82f6;
+  border: 2.5px solid #fff;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.8);
+}
+
+@keyframes nvm-gps-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.35); }
+}
+
+/* ── Destination pin ── */
+.nvm-dest-pin {
+  width: 20px;
+  height: 20px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: linear-gradient(135deg, #1f7a45, #38a169);
+  border: 2.5px solid #fff;
+  box-shadow: 0 2px 8px rgba(31, 122, 69, 0.6);
+}
+
+/* ── Re-center button ── */
+.nvm-recenter-btn {
+  position: absolute;
+  bottom: 24px;
+  right: 16px;
+  z-index: 1000;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #1f7a45;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.nvm-recenter-btn:hover {
+  background: #fff;
+  transform: scale(1.06);
+}
+
+.nvm-recenter-btn.nvm-following {
+  background: linear-gradient(135deg, #1f7a45, #38a169);
+  color: #fff;
+}

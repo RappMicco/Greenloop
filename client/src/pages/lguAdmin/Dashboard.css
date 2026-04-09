@@ -1,0 +1,143 @@
+/* ══ DASHBOARD PAGE ════════════════════════════════════ */
+.db-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ── Hero Header ────────────────────────────────────── */
+.db-header {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px 28px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #0f3d22 0%, #1f7a45 55%, #38a169 100%);
+  box-shadow: 0 10px 30px rgba(31,111,74,0.18);
+  overflow: hidden;
+}
+.db-header::before {
+  content: '';
+  position: absolute;
+  right: -60px; top: -30px;
+  width: 240px; height: 240px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+  pointer-events: none;
+}
+.db-header::after {
+  content: '';
+  position: absolute;
+  right: 100px; bottom: -80px;
+  width: 180px; height: 180px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.04);
+  pointer-events: none;
+}
+@media (min-width: 768px) {
+  .db-header { flex-direction: row; align-items: center; justify-content: space-between; }
+}
+.db-header-content, .db-header-action { position: relative; z-index: 1; }
+
+.db-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.65);
+}
+.db-title {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.05;
+  color: #fff;
+  letter-spacing: -1px;
+  margin-top: 4px;
+}
+.db-subtitle {
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+  margin-top: 6px;
+}
+.db-btn {
+  background: #fff;
+  color: #1f6f4a;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  display: flex; align-items: center; gap: 7px;
+}
+.db-btn:hover { background: #f3fdf7; transform: translateY(-1px); }
+.db-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+/* ── Section ────────────────────────────────────────── */
+.db-section { display: flex; flex-direction: column; gap: 12px; }
+
+.db-section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.db-section-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: #3FAE6A;
+  flex-shrink: 0;
+}
+.db-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.db-section-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(0,0,0,0.06);
+}
+
+/* ── Grid ───────────────────────────────────────────── */
+.db-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+@media (min-width: 640px) {
+  .db-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1280px) {
+  .db-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ── Error ──────────────────────────────────────────── */
+.db-error {
+  border-radius: 12px;
+  background: #fef2f2;
+  border: 1px solid rgba(239,68,68,0.15);
+  color: #dc2626;
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ── Skeleton ───────────────────────────────────────── */
+.db-skeleton {
+  height: 118px;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.05);
+  animation: db-pulse 1.5s ease-in-out infinite;
+}
+@keyframes db-pulse {
+  0%, 100% { opacity: 0.6; }
+  50%       { opacity: 1; }
+}
